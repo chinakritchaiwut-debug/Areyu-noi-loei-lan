@@ -1,0 +1,8 @@
+{
+ "hypothesis":"Neither M5 feed meets both the resolution floor of a first-rank Holm 24 quarter sign test and at least 50% probability of zero path gaps under random entry on half the eligible dates.",
+ "parameters":{"dates":"CLEAR Thai weekdays, >=1 ready slot, 07:00 continuous to slot inclusive, 09:00-22:55","design":"uniform dates without replacement then independent uniform ready time per date. ceil fractions 25/50/100 percent. Require all timestamps 0 to 60 min inclusive every 5 min.","measurement":"exact elementary symmetric mean of daily complete fractions, 10000 simulation draws seed 4301 per feed, expected gaps, calendar year breakdown. Quarter count upper bound from eligible dates. Exact one-sided sign floor 2^-q, first Holm cutoff .05/24."},
+ "data_version":"023b frozen MT5 nativeM5 Jan-Nov 2026 and legacy M5 2019-24 indexes and calendar",
+ "assumptions":"Timestamp-only design diagnostic. Resolution is necessary for a first rejection, not sufficient for power. Random time model does not describe any particular strategy. No change to gates.",
+ "prior_review":"028 assessed matching, 041 examined selected ET paths, 042 flagged limited sign resolution. No population-wide gap feasibility found.",
+ "change":"Exact finite-population and simulation comparison without price outcomes or strategy selection."
+}

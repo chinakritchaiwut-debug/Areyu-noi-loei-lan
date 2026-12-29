@@ -1,0 +1,8 @@
+{
+  "hypothesis":"A long at 15:00 Thai in the last three weekdays of the calendar month has positive stressed expectancy and excess over matched non-window weekdays.",
+  "parameters":{"width":[2,3,4],"primary":3,"calendar":"Mon-Fri, no holiday substitution, no roll if blocked","horizons":[5,15,30,60],"controls":"028 exact minute, quarter, regime, session, prior volatility and non-window only","cost":"029","inference":"quarter sign flips and 10000 cluster bootstrap, Holm 24"},
+  "data_version":"023b parquet/news, legacy 2019-24 and MT5 2026 Jan-Nov",
+  "assumptions":"Coverage >=90%, abs volatility SMD <=0.1 before scoring. Primary needs >=30 legacy pairs, >=10 MT5, no path gaps, positive stressed net and excess all widths both feeds, legacy Holm <=0.05 and positive excess five of six years for common horizon. Exploratory only.",
+  "prior_review":"030 suggestion, journal and memory checked. No pre-existing end-of-month entry located.",
+  "change":"Calendar-only eligibility fixed in advance rather than technical triggers or retrospective last CLEAR date."
+}

@@ -1,0 +1,8 @@
+{
+ "hypothesis":"Native MT5 M15 permits a joint probability >=0.50 of complete 60-minute paths and representation in all nine required quarters at half-date random sampling.",
+ "parameters":{"sample":"2023-01 to 2025-03 CLEAR Thai weekdays. 07:00 continuous M15 to start inclusive, starts 09:00 through 22:45. Require every M15 timestamp through +60.","draw":"Uniform eligible dates without replacement, one uniform ready slot per date, ceil 25/50/100 percent. Half primary. Exact subset probabilities and 10000 joint simulations seed 4401.","gate":"At least 9 represented quarters for theoretical first Holm .05/24, joint probability >=0.5. Report gap-only and quarter-only components separately."},
+ "data_version":"023b manifest MT5 nativeM15_M15 and news calendar, 035 era",
+ "assumptions":"Timestamp-only necessary conditions, no estimate of power, no claim of independent quarters, no price signal or matching. No 5 minute inference.",
+ "prior_review":"035-036 examined activity fields or trigger subsets. 043 examined M5 only.",
+ "change":"Different native cadence and history. Joint quarter representation and no-gap probability for actually sampled dates."
+}

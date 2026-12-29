@@ -1,0 +1,8 @@
+{
+ "hypothesis":"A reversal of the preceding two-hour drift during the first half hour of the London and New York overlap persists after 08:30 New York.",
+ "parameters":{"retracement_percent":[40,50,60],"primary":50,"signal":"At 08:30 NY during London session let D be 07:45 M15 close minus 05:45 close, R be 08:15 close minus 07:45 close, times NY. If D times R negative and 100 abs(R)>=k abs(D), follow R next open. CLEAR Thai only. Use local times throughout year, record DST offset difference.","support":"045 map plus identical NY local decision time for controls. Per arm >=30 pairs, >=90% coverage, abs SMD<=0.10, no gaps, every quarter. Only passing arms scored.","outcomes":"046 native M15 15/30/60 and separate 2026 M5 5/15/30/60. Existing stress and base scenarios, 10000 quarter bootstrap, exact quarter sign flips and Holm 24. Require all arms eligible, positive stress and excess before and after removing two best at same horizon and primary native Holm <=.05."},
+ "data_version":"023b pinned MT5 nativeM15 2023Q1-2025Q1 and nativeM5 Jan-Nov 2026, 045 calendar",
+ "assumptions":"US/UK divergence alone cannot span all nine quarters. Study overlap each season. No inference of news impact or independent confirmation.",
+ "prior_review":"003 long overnight, 007 London flow continuation, 015/016 clock validation, 023b NY opening breakout. No overlap counter-move test.",
+ "change":"Directional retracement measured across the 08 NY session boundary using completed M15 closes, no opening range."
+}

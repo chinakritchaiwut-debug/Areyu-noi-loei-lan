@@ -1,0 +1,8 @@
+{
+ "hypothesis":"The current 2026 supplemental calendar matches both independently recorded earlier local source manifests and an independent metadata-only reconstruction blocks exactly the same Thai days.",
+ "parameters":{"manifests":["032","033"],"rule":"Compare current calendar_extra.csv and news.csv digests against both sources.sha256 files and 023b news pin. Rebuild Jan-Nov 2026 labels using USD High event metadata, parse UTC, convert Asia/Bangkok, block both dates for unspecified times. Require complete date index, all months represented, zero differing labels. Check 045,047,049,050,051 MT5 2026 frozen events and control dates through +60 minutes for blocked or unknown days.","exception":"Preserve conflicting documentation and 053 results, distinguish local corroboration from external source verification."},
+ "data_version":"032 and 033 sources.sha256, 053 calendar_check.json, 023b news.csv and 045-051 saved maps",
+ "assumptions":"Local reproducibility only. No news actuals, prices or external completeness claims.",
+ "prior_review":"032 and 033 covered selected releases. 053 compared original code to output and detected a documented digest discrepancy.",
+ "change":"Check archival source digests including .sha256 files and independently derive full-day mask plus downstream event/control exclusions."
+}

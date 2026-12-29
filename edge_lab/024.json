@@ -1,0 +1,15 @@
+{
+  "hypothesis": "Do any fixed 023b entries meet a strict prior-only eligibility screen for the next year?",
+  "parameters": {
+    "source": "023b legacy primary scale",
+    "years": "2019-2024",
+    "training": "all preceding years from 2017",
+    "minimum": 60,
+    "criterion": "positive average stress and paired stress excess in both prior years individually and expanding history, zero observed training signal gaps",
+    "bootstrap": "10000 resampled calendar quarters, paired excess 95% descriptive intervals, primary scale only, seed 2401"
+  },
+  "data_version": "023b/lock.json and legacy.parquet",
+  "assumptions": "Diagnostic only, reuses seen data, no independent statistical claim. No parameter changes.",
+  "prior_review": "023b and 001-022",
+  "change": "Explicit walk-forward eligibility and clustered intervals instead of passive yearly slices."
+}

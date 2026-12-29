@@ -1,0 +1,8 @@
+{
+ "hypothesis":"A first opposing M5 close after an efficient directional hour provides a continuation entry superior to matched random times.",
+ "parameters":{"efficiency_percent":[40,50,60],"primary":50,"entry":"At t open use 12 close changes ending t-2. Signed net D, total absolute path P. Require P>0, 100 abs(D)>=kP, last change aligns with D, t-1 change opposes D and retraces at most one third of abs(D). Follow sign D, first CLEAR Thai event 09:00-22:55.","benchmark":"028 exact slot, session, quarter, regime, same side, nearest three variance matched nontrigger dates. 029 costs 5/15/30/60, annual fixed-rule slices, quarter sign and 10000 bootstrap, Holm 24.","gate":"per feed and setting coverage >=90%, absolute SMD <=0.10, >=30 pairs, no signal gaps. Require positive stress and excess all settings both feeds, legacy primary Holm <=0.05 and >=5 positive years same horizon."},
+ "data_version":"023b frozen MT5 nativeM5 Jan-Nov 2026 and legacy M5 2019-24",
+ "assumptions":"Previously used development data only. Controls estimate a random eligible time conditional on strata, not deployable trades.",
+ "prior_review":"gold_flow fixed London two-hour continuation and Sniper V5 daily efficiency lack first opposing M5 turn. 023b trend pullback uses different trigger.",
+ "change":"Event-driven entry conditional on a bounded first counter-move after rolling efficiency, no fixed-session entry or exit."
+}

@@ -1,0 +1,8 @@
+{
+  "hypothesis":"Relative tick activity can be evaluated on at least 90% of scheduled CLEAR weekday 09:00-22:45 Thai quarter-hour slots in each MT5 sample, with activity >=1.5 times normal on at least 30 separate dates each.",
+  "parameters":{"samples":["native M15 Jan 2023-Mar 2025","M15 derived from MT5 M5 Jan-Nov 2026"],"feature":"last closed M15 tick count / median of previous 20 weekday counts at same Thai slot, minimum 15 positive observations","aggregation":"require three M5 for derived, exclude terminal capture tail","history":"preceding weekdays regardless of news, no forward outcomes"},
+  "data_version":"023b raw MT5 Parquet manifest and news.csv",
+  "assumptions":"Same provider across eras. No volume assumption for legacy. Report calendar gaps and verify derived sums against M5.",
+  "prior_review":"023b VW tick proxy, 034 proposed availability check",
+  "change":"Cross-era coverage of lagged relative activity, no returns or VWAP."
+}

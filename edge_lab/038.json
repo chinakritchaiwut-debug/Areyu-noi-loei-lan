@@ -1,0 +1,8 @@
+{
+ "hypothesis":"A close beyond the prior high-activity M15 range during the following three M5 candles predicts continuation versus volatility-matched random times.",
+ "parameters":{"levels":[1.3,1.5,1.7],"primary":1.5,"trigger":"035 ratio at M15 close >= level, first strict M5 close outside that bar during next 15 minutes, follow break next open, first per CLEAR day before 23 Thai","benchmark":"030 exact clock session quarter regime nearest three log prior hour realized variance within ln2. Exclude trigger bars and missing setups. Same side, different day.","gate":"per level 30+ pairs coverage >=0.90 abs SMD <=0.10 zero gaps","score":"029 5/15/30/60 matched expectation and costs, quarterly chronological slices, 10000 quarter bootstrap and sign test, Holm 12, require positive stressed and excess, adjusted p<=.05, stable adjacent thresholds"},
+ "data_version":"035 slots and MT5 nativeM5 manifest Jan-Nov 2026 only",
+ "assumptions":"Composite trigger not isolated tick effect. Four quarters descriptive only. No legacy tick counts or true earlier M5 paths.",
+ "prior_review":"036-037 same-candle reversal rejected. No prior delayed activity range continuation in log.",
+ "change":"Separate activity and trigger windows, new directional follow-through hypothesis and random time benchmark."
+}

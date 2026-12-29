@@ -1,0 +1,8 @@
+{
+ "hypothesis":"When a directional shock is absorbed within an hour, the direction of gradual recovery persists. Follow net return opposite to the dominant realized semivariance.",
+ "parameters":{"percent":[60,65,70],"primary":65,"signal":"At M5 open use prior 12 completed close-to-close log returns. Long if sum positive and negative returns contribute >=k percent of total squared returns. Short symmetric. Skip zero variance or zero net. First event per CLEAR Thai day 09:00 to 22:55.","benchmark":"028 same side exact slot regime session quarter nearest three log variance matched other nontrigger dates. 029 costs 5/15/30/60 minutes, annual fixed-rule slices, quarter sign test and 10000 cluster bootstrap, Holm 24.","gate":"per setting >=30 pairs, >=90% coverage, abs SMD <=0.10, no signal path gaps. Require positive stressed mean and excess all settings both feeds, legacy primary Holm <=0.05 and >=5 positive years at common horizon."},
+ "data_version":"023b frozen nativeM5 MT5 Jan-Nov 2026 and legacy M5 2019-24 verified by 040",
+ "assumptions":"Development only. Signed variance divergence does not require a particular temporal order of the shock. No causal claim.",
+ "prior_review":"041 proposed semivariance. No prior signed variance strategy found. 040 uses net absolute efficiency, LO and NY require fixed session ranges.",
+ "change":"Opposing squared return concentration and net displacement, no opening breakout or first pullback condition."
+}

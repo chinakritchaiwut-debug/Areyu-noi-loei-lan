@@ -1,0 +1,8 @@
+{
+  "hypothesis":"At least 80% of 23 feed-family combinations have absolute standardized mean differences <=0.10 on both minute and pre-entry volatility for date-balanced controls.",
+  "parameters":{"scale":1,"windows":"MT5 2026 and legacy 2019-24","features":["minute of hour","log of sum of squared log changes in 12 closed M5 bars plus 1e-12"],"comparison":["uniform time","equal date","exact minute equal date"],"standardization":"pooled population SD including within-control variance, equal event weights","minimum_support":0.90},
+  "data_version":"023b paired identifiers only and 026 primary pool rules",
+  "assumptions":"No outcome columns. Compare exact minute on supported subset separately, require >=90% coverage. Diagnostic thresholds only.",
+  "prior_review":"023b 024 025 026",
+  "change":"Audit covariate overlap without looking at outcomes, not return or random control variance."
+}

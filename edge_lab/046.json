@@ -1,0 +1,8 @@
+{
+ "hypothesis":"MP3 directional midpoint migration has positive stressed continuation and positive excess over frozen 045 random times at a common horizon across both periods.",
+ "parameters":{"primary":"MP3","sensitivity":"MP4 both and MP2 2026 only. Native M15 MP2 excluded.","paths":"Native M15 15/30/60 minutes, native M5 2026 5/15/30/60 minutes. 029 bid open returns, gross excursions, spread floor .15 plus .16 base, double floored spread plus .26 stress USD/oz.","inference":"Exact quarter sign flips, 10000 quarter bootstrap seed 2901, Holm 24 including six unscored, chronological quarter slices, session regime side summaries. Require native MP3 Holm <=.05, positive stress and excess at same horizon across eligible arms and after removing two largest stressed observations per arm."},
+ "data_version":"045 signals.parquet f1c032553b0b16d3a74af4a849c8873c826350e3ad4bc320652cb67ac1edb1fb and 023b pinned calendar and MT5 files",
+ "assumptions":"Diagnostic only. Missing native MP2 prevents promotion. No pooled or independent performance claim.",
+ "prior_review":"045 mapped timestamps only, no MP outcomes in log.",
+ "change":"First outcome scoring of locked MP map. No refit."
+}

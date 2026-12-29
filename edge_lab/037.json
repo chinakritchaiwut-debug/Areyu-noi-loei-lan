@@ -1,0 +1,8 @@
+{
+ "hypothesis":"Range incompatibility alone accounts for more than half of unmatched 036 activity signals in each era and even maximum eligible control range cannot equal mean signal log range.",
+ "parameters":{"events":"all frozen 036, primary 1.5 and descriptive 1.3/1.7","pool":"same era quarter exact slot different CLEAR day ordinary activity 0.5 to 1.25 complete path","partition":"empty pool, neither condition available, shape only available, range only available, both separately but disjoint, joint support","shape":"same sign small nonzero body as 036","range":"absolute log relative range difference <= ln(2)","decision":"shape only available / all unmatched > 0.5 AND paired mean signal minus mean eventwise maximum eligible log range > 0 for both primary eras"},
+ "data_version":"035 slots and 036 events, manifest checked MT5 nativeM15 and nativeM5",
+ "assumptions":"Controls reusable with arbitrary nonnegative unit mass within each event for upper bound. Descriptive feasibility, no returns.",
+ "prior_review":"036 failed balance, 028 nearest matching, no earlier factorial support attribution for activity.",
+ "change":"Order-independent decomposition and attainable mean bound distinguish structural lack of support from nearest-control weighting."
+}

@@ -1,0 +1,8 @@
+{
+  "hypothesis":"At least 19 of 23 feed-family groups meet 90% support and both absolute SMD limits of 0.10 with exact minute plus variance matching.",
+  "parameters":{"scale":1,"pools":"027 primary event ids, same strata and different day","caliper":"absolute log variance difference <= ln(2)","weight":"up to three closest dates, equal mass, fractional cutoff ties, one date minimum","minimum_support":0.90,"max_abs_smd":0.10},
+  "data_version":"023b frozen paired IDs and 027 features",
+  "assumptions":"Outcome blind. Conditional on observable paths in the original dataset. Track reuse and singleton support.",
+  "prior_review":"025 through 027",
+  "change":"Apply fixed variance caliper and nearest matches rather than exact time alone. No returns used."
+}

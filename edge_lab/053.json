@@ -1,0 +1,8 @@
+{
+ "hypothesis":"Two disjoint legacy five-year development blocks each have full calendar labels, every month represented by complete CLEAR paths, >=90% of CLEAR weekdays fully observed and >=12 populated quarters.",
+ "parameters":{"windows":"legacy 2013-2017 and 2018-2022, MT5 nativeM15 2023Q1-2025Q1 and nativeM5 2026 Jan-Nov separate descriptive comparisons only","coverage":"M15 UTC timestamp presence 07:00 through 23:45 Thai inclusive all 68 slots. Reconstruct calendar with original pinned source and verify per-day agreement. Require >=51 consecutive represented months and >=12 populated quarters with >=90% complete CLEAR weekdays and no missing labels.","outputs":"calendar-only and timestamp-only day flags, monthly counts, longest run of populated months. No outcome filters."},
+ "data_version":"023b pinned manifest M15 and news labels. 2010-12 untouched here. No Apr-Dec 2025 evaluation.",
+ "assumptions":"Reused history, disjoint is not independent. A complete day metric is diagnostic, never a retrospective selection filter. Local calendar consistency is not external validation.",
+ "prior_review":"012 covered M5 bins in 2013-14, 043 M5 fractions, 044 native M15 slots. 052 calls for disjoint histories.",
+ "change":"Joint monthly and daily completeness against reconstructed calendars, in two fixed 60-month legacy blocks preceding MT5."
+}

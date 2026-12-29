@@ -1,0 +1,8 @@
+{
+ "hypothesis":"An approach to an untouched multiple of ten USD per ounce predicts continuation toward the level versus matched random times.",
+ "parameters":{"distance_percent":[20,30,40],"primary":30,"signal":"M15 next open. Let A be mean high-low of four closed bars preceding last closed bar B. C is B close, P previous close. Long toward L=10 ceil(C/10) if P<L-kA/100<=C<L, all five highs strictly below L. Mirror short toward 10 floor(C/10) with all five lows above. First eligible CLEAR Thai signal 09:00-22:45, continuous from 07.","support":"045 frozen exact quarter time session regime and prior hour log variance controls. Per arm 30 pairs, >=90% coverage, abs SMD<=.10, all quarters, zero signal gaps. Score passing arms only.","outcomes":"046 cost scenarios and quarter inference, native M15 15/30/60 and separate 2026 M5 5/15/30/60. 10000 quarter bootstrap and Holm 24. Require all arms eligible, stressed mean and excess positive before and after top two removal at common horizon and native primary Holm <=.05."},
+ "data_version":"023b frozen MT5 nativeM15 Jan 2023-Mar 2025 and nativeM5 Jan-Nov 2026, 045 calendar",
+ "assumptions":"Tests signed forward returns, not probability of touching the level or target exits. Fixed USD grid exploratory only. No empirical executable spread data.",
+ "prior_review":"No round-level approach in indexed log or gold modules. Existing breakouts require a crossed historical boundary. 048 retained scenario costs.",
+ "change":"Exogenous decimal price grid, approach from outside volatility-scaled band before first touch in five bars."
+}

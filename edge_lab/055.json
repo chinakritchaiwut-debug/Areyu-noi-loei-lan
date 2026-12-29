@@ -1,0 +1,8 @@
+{
+ "hypothesis":"Repeated rejection of the same extreme without a second penetration predicts reversal after a separated retest.",
+ "parameters":{"tolerance_percent":[15,25,35],"primary":25,"rule":"B last closed M15 bar, A 3 to 6 bars before B. Long if A.low below preceding bar low, A and B close strictly above own midpoints, B.low between A.low and A.low+k% of A range inclusive. Every intervening low strictly above B.low, at least one intervening close above A.high. Mirror short. Any valid separation, skip conflict, first next open 09:00-22:45 CLEAR Thai, complete from 07.","support":"045 map and 047 gates: >=30 pairs, >=90% coverage, abs SMD <=.10, all quarters, zero gaps per arm. Score eligible arms only.","outcomes":"046 costs and inference, native M15 15/30/60 and 2026 M5 5/15/30/60, quarter sign and 10000 bootstrap. Holm 24 and cumulative Holm 144 with 052 and 050. Require all arms eligible, stressed mean and excess positive before and after top two removal at common horizon, native primary adjusted p<=.05."},
+ "data_version":"023b MT5 nativeM15 Jan 2023-Mar 2025 and nativeM5 Jan-Nov 2026, 054 calendar, 052 multiplicity",
+ "assumptions":"Exploration only. Available quarter resolution inadequate for cumulative confirmation. No exit development.",
+ "prior_review":"034 immediate swept level retest requires penetration and third bar confirmation. LS uses single sweep. No separated nonpenetrating double rejection found.",
+ "change":"Intervening close beyond first bar and multi-bar separation, no second sweep or breakout confirmation."
+}

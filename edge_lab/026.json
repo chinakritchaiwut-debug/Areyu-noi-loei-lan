@@ -1,0 +1,8 @@
+{
+  "hypothesis":"Conditional sampling noise exceeds the absolute time-versus-day weighting shift in at least 75 percent of the 92 cells.",
+  "parameters":{"source":"025 primary paired events","horizons":[5,15,30,60],"estimator":"sqrt(sum within-event uniform-time population variance)/n versus absolute difference between all-time and equal-date mean","threshold":0.75},
+  "data_version":"023b frozen primary outcomes and 025 control pools",
+  "assumptions":"Independent control draws conditional on fixed historical pools, not independent market observations. Report sign changes separately. No return optimization.",
+  "prior_review":"023b,024,025",
+  "change":"Exact uniform-time integration isolates draw variation from the equal-day weighting change in 025."
+}

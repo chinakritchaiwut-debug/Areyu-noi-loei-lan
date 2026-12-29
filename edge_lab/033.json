@@ -1,0 +1,8 @@
+{
+  "hypothesis":"Scheduled FOMC statement timestamps correspond to the correct next Thai date and that entire date is blocked.",
+  "parameters":{"period":"Jan-Nov 2026","events":["FOMC Statement","Federal Funds Rate"],"criterion":"every regular decision has each USD High tag exactly once at statement time and next Thai date HIGH, no unexpected tags","scope":"inspect saved 023b event and control dates and 028 additional controls for overlap"},
+  "data_version":"023b news.csv, calendar_extra.csv and 028 matches digest",
+  "assumptions":"Use published Federal Reserve schedule and release timestamps, separate unverified calendar dates from actual published statements. No price returns.",
+  "prior_review":"032 verified CPI and employment only",
+  "change":"Validate midnight rollover and cross-check benchmark dates, not same-day morning events."
+}

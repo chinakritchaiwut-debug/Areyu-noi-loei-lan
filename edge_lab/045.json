@@ -1,0 +1,8 @@
+{
+ "hypothesis":"Incremental M15 midpoint migration through overlapping ranges has comparable nontrigger controls across all quarters, allowing a later continuation test.",
+ "parameters":{"transitions":[2,3,4],"primary":3,"rule":"Midpoint=(H+L)/2. Last k transitions among k+1 completed M15 bars all strictly increasing for long, decreasing for short. Each adjacent intersection length >= half the larger range, both ranges positive. First signal per CLEAR Thai weekday 09:00-22:45, history continuous from 07. Follow at next open.","benchmark":"028 nearest 3 with ties, log sum squared previous four M15 log returns plus 1e-12 inside log, distance <=ln2. Same Thai quarter, exact time, DST session, trailing hour sign, same assigned side, no trigger, different day.","gate":"Per era and k >=30 pairs, >=90% coverage, absolute SMD <=0.10, no incomplete signal paths, paired support every available quarter (9 and 4). Require both primary arms before separate outcome study."},
+ "data_version":"023b manifest MT5 nativeM15 2023Q1-2025Q1 and nativeM5 2026 Jan-Nov separate, 044 and 043 calendar",
+ "assumptions":"Design only. Check paths through +60 using native cadence. Subsequent 15/30/60 plus 2026-only 5 minutes subject to separate registration, 029 costs, Holm 24.",
+ "prior_review":"Gold strategy Ichimoku uses multibar extremes, 030 uses nested containment then breakout, 044 suggested overlapping midpoint migration. No matching rule found.",
+ "change":"Single-candle midpoints moving in one direction under symmetric adjacent overlap, no breakout."
+}

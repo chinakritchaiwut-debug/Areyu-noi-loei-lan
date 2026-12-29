@@ -1,0 +1,8 @@
+{
+ "hypothesis":"An M15 close clearing a nearly flat boundary after three bars compress from one side predicts continued motion beyond matched random entries.",
+ "parameters":{"percent":[40,50,60],"primary":50,"entry":"A,B,C,D are last four closed M15 bars oldest first. Long if A.low<B.low<C.low, highs of ABC not strictly decreasing, dispersion max(high)-min(high) <= k/100 times C.low-A.low, and D.close strictly above all ABC highs. Mirror short. Next open, first CLEAR Thai event 09:00-22:45, complete history since 07.","support":"045 map exact slot, session, quarter, regime, nearest log variance controls. Require >=30 pairs, >=90% coverage, abs SMD<=.10, all quarters and zero signal gaps per arm. Score passing arms only.","outcomes":"046 costs and inference. Native M15 15/30/60 and separate 2026 M5 5/15/30/60. Exact quarter signs, 10000 quarter bootstrap, Holm 24. Require all arms supported, positive stressed and excess before and after top two removal at common horizon, primary native Holm <=.05."},
+ "data_version":"023b manifest MT5 nativeM15 2023Q1-2025Q1 and nativeM5 Jan-Nov 2026, 045 calendar",
+ "assumptions":"Envelope compression only, no assumed intrabar order. Fixed spread floors are scenarios.",
+ "prior_review":"030 nested bars explicitly excluded. Prior day compression and 047 two-sided expansion use different triggers. No flat-boundary compression test found.",
+ "change":"Asymmetric relative movement of extremes with strict nested setups removed."
+}

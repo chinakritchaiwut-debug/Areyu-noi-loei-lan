@@ -1,0 +1,8 @@
+{
+  "hypothesis":"Unusually high tick activity in a small-body M15 candle predicts reversal versus matched small-body candles with ordinary activity.",
+  "parameters":{"activity":[1.3,1.5,1.7],"primary":1.5,"body":"0 < absolute close-open <= one third of range","entry":"first qualifying 035 slot per CLEAR Thai day, fade prior body at next open","controls":"same era, Thai quarter, exact clock slot, same body direction and small body, ratio 0.5 to 1.25, different day, nearest 3 log relative range within ln(2), ties shared","precondition":"at least 30 matches, >=90% coverage, absolute log range SMD <=0.10 and no missing signal paths per arm before outcome scoring"},
+  "data_version":"035 slots.parquet and pinned MT5 M15 plus M5",
+  "assumptions":"No outcome selection. If overlap passes, lock a separate outcome study with 15/30/60 and 2026-only 5 minutes, matched price controls, stress and multiplicity. Short same-provider history cannot confirm.",
+  "prior_review":"035 established tick availability, 009 tested long wicks without activity, VW is unrelated.",
+  "change":"First activity-conditioned reversal design, test feasibility of like-for-like price controls without future price returns."
+}

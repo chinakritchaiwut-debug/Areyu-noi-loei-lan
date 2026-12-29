@@ -1,0 +1,8 @@
+{
+ "hypothesis":"The first repeated direction after alternating M15 close changes predicts continuation beyond matched random entries.",
+ "parameters":{"alternating_changes":[3,4,5],"primary":4,"entry":"At open t, k nonzero consecutive completed close changes ending at t-2 must alternate strictly. Change ending t-1 must repeat the last sign. Follow this sign at t. First eligible per CLEAR Thai date 09:00-22:45 with history continuous since 07.","support":"045 frozen control map, same session exact time quarter and regime, nearest log variance. Per arm require >=30 paired, >=90% coverage, abs SMD<=.10, zero path gaps, every quarter represented. Only score passing arms.","outcomes":"046 base and stress cost scenarios, 15/30/60 on native M15, separate 2026 M5 5/15/30/60. Exact quarter sign flips, 10000 quarter bootstrap, Holm 24 and cumulative 168. All arms must pass, stressed mean and excess positive before and after trimming two largest outcomes at common horizon, adjusted primary native p<=.05."},
+ "data_version":"023b pinned MT5 nativeM15 2023Q1-2025Q1 and nativeM5 Jan-Nov 2026, 054 calendar, cumulative 055",
+ "assumptions":"Development screen only, insufficient quarters for cumulative confirmation. No independent claim.",
+ "prior_review":"No alternating return sequence trigger in log. 040 efficiency and 042 semivariance use magnitude. 055 uses level rejection.",
+ "change":"Pure sign order transition from alternation to repetition, no magnitude, price level or indicator threshold."
+}

@@ -1,0 +1,8 @@
+{
+ "hypothesis":"Reported zero spreads cluster within Thai dates beyond quarter and clock effects in both native samples.",
+ "parameters":{"sample":"045 full CLEAR M15 decision slots using native spread at 0/15/30/60 minutes and 2026-only 5. Paired 047 EX2 actual cost-side zero and floor shares versus weighted controls.","test":"Entry slots only. Count adjacent zero-zero pairs within dates at 15-minute spacing. Independently permute date assignments within each quarter and slot among eligible observations, preserving slot counts. 10000 draws seed 4801 per era. One-sided plus-one p Holm 2, require positive excess and adjusted p<=0.05 both eras.","diagnostics":"Report zero fraction, below .15 fraction, cost proxy mean and all-zero dates. No price returns or cost changes."},
+ "data_version":"023b pinned MT5 2023Q1-2025Q1 M15 and Jan-Nov 2026 M5. 047 signals SHA256 743b51e2369940b00282867b1cba30bb16d0fa049feb54f60247dee3a9b192d4",
+ "assumptions":"Descriptive recording diagnostic. Bar fields do not establish executable quotes. No inference about causes.",
+ "prior_review":"Manifest has whole-file zero counts only. 047 suggested diagnostic after EX2 rejection.",
+ "change":"Conditional clustering on eligible clocks and matched exposure at the cost-bearing endpoint."
+}

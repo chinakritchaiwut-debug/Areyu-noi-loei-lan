@@ -1,0 +1,8 @@
+{
+ "hypothesis":"At least 90% of distinct missing 040 legacy M5 buckets lack raw timestamp coverage under both clock mappings, with zero aggregation mismatches.",
+ "parameters":{"sample":"All legacy 040 events, 13 M5 timestamps inclusive 0..60, deduplicate bucket timestamps for attribution","classification":"raw incomplete if both mapped unique minute counts below five, otherwise quarantine or unexplained. Compare retained M1 count==5 against stored M5 presence. Reconcile all event gap flags. Count endpoint-only gaps with final minute-zero timestamp present separately."},
+ "data_version":"040 signals.parquet, 023b manifest legacy M1 raw timestamps and M1 M5 Parquet 2019-24, frozen Thai news calendar",
+ "assumptions":"Timestamp availability only, no forward prices, no interpolation, no reinstatement or scoring.",
+ "prior_review":"017 checked a different session and sample. 040 first recorded efficiency signal gaps.",
+ "change":"Attribute frozen event gaps to source coverage versus clock filtering or aggregation and identify any conservative terminal bar requirement."
+}

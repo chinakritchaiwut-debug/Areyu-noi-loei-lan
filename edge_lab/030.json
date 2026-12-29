@@ -1,0 +1,8 @@
+{
+  "hypothesis":"A close outside the mother range after two strictly nested M5 inside bars predicts continuation after costs.",
+  "parameters":{"depths":[1,2,3],"primary":2,"entry":"first per CLEAR day next open 09:00–22:55 Thai","windows":"legacy 2019–24 and MT5 Jan–Nov 2026","horizons":[5,15,30,60],"matching":"028 nearest 3, same time, session, quarter and regime, other dates without trigger, log variance distance <=ln2","inference":"029 quarter sign flips and bootstrap, Holm 24"},
+  "data_version":"023b parquet and news lock",
+  "assumptions":"Require 30 paired per feed, >=90% coverage, no missing selected paths, absolute volatility SMD <=0.10, positive stressed net and excess on both feeds at all depths, legacy primary Holm <=0.05 and positive excess 5 of 6 years at common horizon. No portfolio inference.",
+  "prior_review":"V4 uses four vs sixteen M15 range ratio with direction, 002 uses daily NR7, 023b DC uses rolling channel.",
+  "change":"Consecutive strict containment, no trend filter, break mother candle and compare to volatility-balanced controls."
+}

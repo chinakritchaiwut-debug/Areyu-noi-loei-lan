@@ -1,0 +1,8 @@
+{
+  "hypothesis":"The inherited UTC clock yields exact Eastern release timestamps for 2026 CPI and payrolls across winter and summer and blocks the associated Thai release dates.",
+  "parameters":{"events":["CPI m/m","Non-Farm Employment Change"],"period":"January-November 2026","source":"BLS release calendars","criterion":"all scheduled rows accounted for with exact NY date and time, no duplicate or extra anchor, no CLEAR on Thai anchor date"},
+  "data_version":"023b news.csv and calendar_extra.csv",
+  "assumptions":"Check published schedules separately from clock consistency and mark inaccessible dates unresolved. No actuals, prices or inference about other releases.",
+  "prior_review":"015 raw price clock, 004 synthetic checks and 031 suggestion",
+  "change":"External anchor validation of separate 2026 news input, not a price study."
+}

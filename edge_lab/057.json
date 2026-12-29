@@ -1,0 +1,8 @@
+{
+ "hypothesis":"At least 90% of frozen AR4 event histories are available and reproduce the exact signal on legacy M15 at the same UTC instant in each era.",
+ "parameters":{"sample":"All 056 AR4 signals before matching, including unmatched. Same six completed M15 close stamps from t-90 through t-15 on CLEAR Thai dates. Verify index overlap before price access. Require both 90% coverage and 90% agreement conditional on coverage separately in each era.","checks":"No interpolation or shift. Reconcile MT5 side for each event. In 2026 also reconstruct six closes from final M5 constituent with all three M5 timestamps present. Report by quarter, count flat changes and direction disagreement."},
+ "data_version":"023b pinned manifest and news, 056 signals SHA256 9c6b116afe3137c16174df958ad20795ce40422ef4e6d23ac2be16fe593abafb",
+ "assumptions":"Measurement audit only. Legacy identity unverified. Same-time signal, not necessarily first legacy event. No post-entry path or profitability inference.",
+ "prior_review":"025 tested random control estimates. 056 suggested raw sign reproducibility across feeds. No earlier event-level AR4 input comparison.",
+ "change":"Probe sensitivity of five sign sequence to provider differences and test derived M15 close integrity independently."
+}

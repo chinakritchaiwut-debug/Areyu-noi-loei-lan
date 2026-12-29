@@ -1,0 +1,8 @@
+{
+  "hypothesis":"At least 90% of primary excess signs persist with all eligible control dates equally weighted instead of one random time.",
+  "parameters":{"scale":1,"horizons":[5,15,30,60],"comparison":"mean control by date then across eligible other dates; identical 023b strata, PN minute zero","evaluation":"MT5 2026, legacy 2019-24","metric":"sign agreement across 92 cells, ties count only if identical signs"},
+  "data_version":"023b/lock.json and frozen paired events",
+  "assumptions":"Diagnostic only, no selection or new significance claim. Reuse and future control dates within quarter allowed for retrospective benchmarking only.",
+  "prior_review":"023b single random control and 024 annual eligibility",
+  "change":"Integrate over all controls with equal date weight to eliminate random draw variance and reduce date concentration."
+}

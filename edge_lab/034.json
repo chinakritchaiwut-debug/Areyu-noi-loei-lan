@@ -1,0 +1,8 @@
+{
+  "hypothesis":"A one-sided sweep followed by a held retest and a close through both highs predicts continuation of the reversal.",
+  "parameters":{"prior_bars":[9,12,15],"primary":12,"long":"A trades below previous k-bar low L, no high sweep and closes inside. B touches or penetrates L but stays above A low and closes above L. C closes above both A and B highs. Enter at D open. Mirror short.","horizons":[5,15,30,60],"benchmark":"028 controls, 029 costs and quarter inference, Holm 24"},
+  "data_version":"023b news/price Parquet legacy 2019-24 and MT5 Jan-Nov 2026",
+  "assumptions":"First eligible signal per Thai CLEAR day. Require coverage >=90%, absolute volatility SMD <=0.10 and 30 paired events per feed before scoring each setting. Require zero primary path gaps, positive stress and excess across all settings both feeds, primary legacy Holm <=0.05 and >=5 positive years at common horizon.",
+  "prior_review":"001 opening failure, V4 Rebound, LS and FB use single rejection or immediate reentry. 033 proposed delayed test.",
+  "change":"Distinct three-closed-bar sequence including explicit retest of swept level, higher low and subsequent structure break. No immediate reversal entry."
+}

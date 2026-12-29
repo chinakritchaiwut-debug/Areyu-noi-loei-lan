@@ -1,0 +1,8 @@
+{
+ "hypothesis":"After two-sided M15 range expansion, the next bar closing beyond the expansion predicts continuation.",
+ "parameters":{"lookback":[1,2,3],"primary":2,"signal":"A at t-2 has high strictly above and low strictly below extrema of preceding k closed M15 bars. B at t-1 closes strictly above A high for long, below A low for short. First eligible next open per CLEAR Thai day 09:00-22:45, history continuous since 07.","support":"045 exact slot quarter regime session nearest 3 volatility controls with ties, same assigned direction. Freeze map first. Per arm >=30 pairs, >=90% coverage, abs SMD<=0.10, no signal gaps, all quarters represented. Score passing arms only.","outcomes":"046 native M15 15/30/60 and separate 2026 M5 5/15/30/60, same base and stress spread plus costs, exact quarter sign test, 10000 quarter bootstrap, Holm 24. Require all arms pass support, positive stressed and matched excess before and after top two removed at same horizon, native primary Holm <=.05."},
+ "data_version":"023b frozen MT5 nativeM15 Jan 2023-Mar 2025 and nativeM5 Jan-Nov 2026, 045 calendar",
+ "assumptions":"No inferred order of expansion extremes. No independent confirmation or pooled periods.",
+ "prior_review":"023b LS skips two-sided sweeps, 030 requires containment, 034 requires one-sided sweep and retest, 046 retired midpoint migration.",
+ "change":"Strict outside range on both sides then separate close clearing the entire expansion, no midpoint or retest."
+}

@@ -1,0 +1,8 @@
+{
+  "hypothesis":"At least one family and horizon exhibits positive stressed expectancy and stressed excess on both providers, positive stressed excess in 5 of 6 legacy years and Holm p <= 0.05 on legacy.",
+  "parameters":{"scale":1,"horizons":[5,15,30,60],"cost":"023b","primary":"stress excess","clusters":"Thai quarter","randomization":"10000 sign flips, exact enumeration for <=12 quarters","seed":2901,"multiplicity":"Holm 92","bootstrap":"10000 quarter clusters"},
+  "data_version":"023b primary events and 028/matches.sha256",
+  "assumptions":"Only matched support. Conditional diagnostic on reused observations, not independent validation. MT5 descriptive with only four quarters.",
+  "prior_review":"023b and 024 failed. 025-028 showed imbalance and locked an outcome-blind replacement benchmark.",
+  "change":"Evaluate the exact-minute prior-variance matched distribution, preserve all horizons and control reuse within calendar quarters."
+}

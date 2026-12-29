@@ -1,0 +1,8 @@
+{
+ "hypothesis":"A large midnight-to-07 Thai repricing still at least half retained at 09 predicts further intraday continuation.",
+ "parameters":{"bps":[15,20,25],"primary":20,"entry":"Tue-Fri CLEAR Thai 09 open in direction of 07 open minus prior calendar 23:55 M5 close if absolute move >= k bps of that close and 08:55 close retains >=50% in direction. Complete 07-09, valid anchor required also for controls.","benchmark":"028 exact slot, session, quarter, regime, nearest three variance matched nontrigger dates same side. 029 costs and inference 5/15/30/60, Holm 24, annual fixed-rule slices.","gate":"per feed and threshold >=30 pairs, coverage >=90%, absolute SMD <=0.10 and no signal gaps. Require positive stressed and excess all settings both feeds, legacy primary Holm <=0.05 and >=5 positive years at same horizon."},
+ "data_version":"023b frozen MT5 nativeM5 Jan-Nov 2026 and legacy M5 2019-24",
+ "assumptions":"Two historical endpoints only, no overnight positions or claims of an exchange opening gap. Prior date is price context only. Exclude weekends and missing anchors. Development only.",
+ "prior_review":"003 long overnight exposure, 014 continuous overnight path, 016 weekend work and 017 daytime agreement are distinct.",
+ "change":"Fixed Thai weekday overnight displacement and half-retention filter, no overnight exposure or need for a continuous rollover path."
+}

@@ -1,0 +1,8 @@
+{
+ "hypothesis":"In both MT5 eras the four scored M15 screens have median pairwise primary event date Jaccard >=0.25 and share some identical control timestamps. No scored arm survives cumulative Holm.",
+ "parameters":{"screens":["046","047","049","051"],"primary":["MP3","EX2","RA30","AC50"],"multiplicity":"Holm 96 primary, 120 sensitivity including all-unscored 050, pad missing tests p=1. Report minimum quarters for first rejection assuming exact one-sided sign flips.","reuse":"Paired primary events only. Within era and each family pair report unique date and UTC start Jaccard, exact shared controls, normalized shared control weight, and event starts less than 60 minutes apart on same Thai day. No pooling across eras."},
+ "data_version":"045/047/049/051 frozen signal maps and 046/047/049/051 summaries, 050 balance. 023b development data only.",
+ "assumptions":"Retrospective diagnostic across this comparable subset only. Overlap does not estimate independence. No new entry, price outcome or threshold selection.",
+ "prior_review":"043 assessed one 24-test screen. 051 suggested cross-screen audit. No previous cumulative Holm or paired date Jaccard audit located.",
+ "change":"Account for repeated screens and control reuse across families rather than only within."
+}
